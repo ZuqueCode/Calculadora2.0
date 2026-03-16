@@ -1,0 +1,23 @@
+
+body{
+
+    color: aliceblue;
+
+}
+
+
+
+
+
+
+
+
+.black{
+position: absolute;
+background-color: rgb(70, 70, 70);
+align-items:center ;
+display:flex ;
+height: 200px;
+width: 200px;
+
+}
